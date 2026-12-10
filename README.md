@@ -134,7 +134,34 @@ Open the local URL displayed in the terminal.
 
 | DELETE | /api/expenses/:id | Delete transaction |
 
+## Application Architecture
 
+SpendWise uses the MERN stack architecture.
+
+- **Frontend:** React.js displays the dashboard and handles user interactions.
+- **Backend:** Node.js and Express.js handle API requests.
+- **Database:** MongoDB stores income and expense transactions.
+- **API Communication:** Axios connects the frontend with the backend.
+
+### Data Flow
+
+User → React Frontend → Axios → Express Backend → MongoDB
+
+## Application Screenshots
+
+### Dashboard
+![SpendWise Dashboard](screenshots/dashboard.png)
+
+### Add Transaction
+![Add Transaction](screenshots/add transaction.png)
+
+### Transaction History
+![Transaction History](screenshots/transaction history.png)
+
+### Search and Filter
+![Search and Filter](screenshots/filter and search.png)
+## Delete
+![Delete](screenshoots/delete.png)
 
 \## Author
 
