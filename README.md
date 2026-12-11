@@ -150,16 +150,16 @@ User → React Frontend → Axios → Express Backend → MongoDB
 ## Application Screenshots
 
 ### Dashboard
-![SpendWise Dashboard](screenshots/dashboard.png)
+![SpendWise Dashboard](screenshoots/dashboard.png)
 
 ### Add Transaction
-![Add Transaction](screenshots/add transaction.png)
+![Add Transaction](screenshoots/addtransaction.png)
 
 ### Transaction History
-![Transaction History](screenshots/transaction history.png)
+![Transaction History](screenshoots/transactionhistory.png)
 
 ### Search and Filter
-![Search and Filter](screenshots/filter and search.png)
+![Search and Filter](screenshoots/filtersearch.png)
 ## Delete
 ![Delete](screenshoots/delete.png)
 
