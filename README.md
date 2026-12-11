@@ -163,6 +163,48 @@ User → React Frontend → Axios → Express Backend → MongoDB
 ## Delete
 ![Delete](screenshoots/delete.png)
 
+
+## Testing
+
+The SpendWise application was manually tested to verify its main features and functionality.
+
+### Test Cases Performed
+
+- Add income transactions.
+- Add expense transactions.
+- View transaction history.
+- Edit existing transactions.
+- Delete transactions.
+- Search transactions by category and description.
+- Filter income and expense transactions.
+- Verify total income, total expenses and balance calculations.
+- Validate empty and invalid form inputs.
+
+### Testing Result
+
+All the above manual test cases were executed successfully. The application behaved as expected during testing.
+
+### AI-Assisted Testing
+
+Code0 was used to analyze the SpendWise source code and generate nine manual test cases. These test cases were then executed manually to verify the application's functionality.
+
+
+## Code0 Usage
+
+Code0 was used as an AI-assisted development tool during the development of SpendWise.
+
+### Activities Performed
+
+1. **Code Exploration:** Used Code0 to understand the project folder structure, React components, backend APIs, and MongoDB database flow.
+
+2. **Test Case Generation:** Used Code0 to generate nine manual test cases covering the major application features. Executed the test cases manually.
+
+3. **Backend Code Review:** Used Code0 to review backend files and identify possible improvements related to API error handling, MongoDB ID validation, input validation, and database connections.
+
+### Independent Verification
+
+The generated test cases were manually executed, and the suggested backend improvements were reviewed before implementation.
+
 \## Author
 
 
