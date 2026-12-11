@@ -204,6 +204,33 @@ Code0 was used as an AI-assisted development tool during the development of Spen
 ### Independent Verification
 
 The generated test cases were manually executed, and the suggested backend improvements were reviewed before implementation.
+## Live Application
+
+**Live Demo:** https://spentwise-personel-expenses-tracker-three.vercel.app/
+
+**GitHub Repository:** https://github.com/Latha309/Spentwise-Personel-Expenses--Tracker
+
+**Backend API:** https://spentwise-personel-expenses-tracker.onrender.com
+
+## Deployment
+
+- Frontend: Vercel
+- Backend: Render
+- Database: MongoDB Atlas
+
+## Live Testing
+
+All major application features were tested successfully on the deployed application, including:
+
+1. Add income transaction.
+2. Add expense transaction.
+3. Verify summary calculations.
+4. Edit transactions.
+5. Delete transactions.
+6. Search transactions.
+7. Filter transactions.
+
+**Testing Status:** All tests passed.git 
 
 \## Author
 
