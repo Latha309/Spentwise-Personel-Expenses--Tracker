@@ -2,64 +2,137 @@
 
 ## About the Project
 
-SpendWise is a personal expense tracking application developed using the MERN stack (MongoDB, Express.js, React.js, and Node.js).
+SpendWise is a personal expense tracking application developed using the MERN Stack (MongoDB, Express.js, React.js, and Node.js).
 
-It helps users manage their personal finances by recording income and expenses. Users can track transactions, view financial summaries, and manage their spending through a simple dashboard.
+It helps users manage their personal finances by recording income and expenses. Users can track transactions, view financial summaries, and manage their spending through a simple and attractive dashboard.
+
+## Technologies Used
+
+**Frontend:**
+- React.js
+- HTML
+- CSS
+- JavaScript
+- Axios
+
+**Backend:**
+- Node.js
+- Express.js
+
+**Database:**
+- MongoDB
+
+**Tools:**
+- VS Code
+- Git and GitHub
+- Postman
+- Vercel
+- Render
 
 ## Features
 
 - Add income and expense transactions.
 - View transaction history.
-- Edit and delete transactions.
+- Edit existing transactions.
+- Delete transactions.
 - Search transactions by category or description.
-- Filter transactions by income or expense.
-- Calculate total income, total expenses, and balance.
-- Store transaction details in MongoDB.
-- Validate transaction inputs.
+- Filter income and expenses.
+- Display total income, total expenses, and balance.
+- Automatically update financial summaries.
+- Responsive and user-friendly dashboard.
 
-## Technologies Used
+## Project Structure
 
-| Category | Technologies |
-|---|---|
-| Frontend | React.js, HTML, CSS, JavaScript, Axios, Vite |
-| Backend | Node.js, Express.js |
-| Database | MongoDB, Mongoose |
-| Tools | VS Code, Git, GitHub, Code0 |
+```text
+## Project Structure
+
+```text
+SpendWise/
+│
+├── backend/
+│   ├── config/
+│   │   └── db.js
+│   ├── models/
+│   │   └── Expense.js
+│   ├── routes/
+│   │   └── expenseRoutes.js
+│   ├── server.js
+│   ├── .env
+│   └── package.json
+│
+├── frontend/
+│   ├── public/
+│   ├── src/
+│   │   ├── assets/
+│   │   ├── components/
+│   │   │   ├── Navbar.jsx
+│   │   │   ├── Sidebar.jsx
+│   │   │   ├── ExpenseForm.jsx
+│   │   │   ├── Summary.jsx
+│   │   │   └── ExpenseList.jsx
+│   │   ├── services/
+│   │   │   └── api.js
+│   │   ├── App.css
+│   │   ├── App.jsx
+│   │   ├── index.css
+│   │   └── main.jsx
+│   ├── index.html
+│   ├── package.json
+│   └── vite.config.js
+│
+└── README.md
+```
 
 ## Installation and Setup
 
-### Backend
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/Latha309/Spentwise-Personel-Expenses--Tracker.git
+```
+
+### 2. Navigate to the Project
+
+```bash
+cd SpendWise
+```
+
+### 3. Install Backend Dependencies
 
 ```bash
 cd backend
 npm install
 ```
 
-Create a `.env` file inside the backend folder and add your MongoDB connection string:
+### 4. Configure Environment Variables
+
+Create a `.env` file inside the backend folder.
 
 ```env
 PORT=5000
 MONGO_URI=your_mongodb_connection_string
 ```
 
-Start the backend:
+### 5. Start the Backend
 
 ```bash
-npm run dev
+npm start
 ```
 
-### Frontend
+### 6. Install Frontend Dependencies
 
 Open another terminal:
 
 ```bash
 cd frontend
 npm install
-npm run dev
 ```
 
-Open the local URL displayed in the terminal.
+### 7. Start the Frontend
 
+```bash
+npm run dev
+```
 ## API Endpoints
 
 | Method | Endpoint | Description |
@@ -146,11 +219,11 @@ The generated test cases were manually executed, and the suggested backend impro
 
 ## Live Application
 
-**Live Demo:** [https://spentwise-personel-expenses-tracker-three.vercel.app/](https://spentwise-personel-expenses-tracker-three.vercel.app/)
+**Live Demo:** [https://spentwise-personel-expenses-tracker-three.vercel.app/]
 
-**GitHub Repository:** [https://github.com/Latha309/Spentwise-Personel-Expenses--Tracker](https://github.com/Latha309/Spentwise-Personel-Expenses--Tracker)
+**GitHub Repository:** [https://github.com/Latha309/Spentwise-Personel-Expenses--Tracker]
 
-**Backend API:** [https://spentwise-personel-expenses-tracker.onrender.com](https://spentwise-personel-expenses-tracker.onrender.com)
+**Backend API:** [https://spentwise-personel-expenses-tracker.onrender.com]
 
 ## Deployment
 
