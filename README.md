@@ -25,7 +25,6 @@ It helps users manage their personal finances by recording income and expenses. 
 **Tools:**
 - VS Code
 - Git and GitHub
-- Postman
 - Vercel
 - Render
 
