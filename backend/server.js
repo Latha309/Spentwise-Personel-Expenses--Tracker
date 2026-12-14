@@ -8,8 +8,17 @@ const expenseRoutes = require("./routes/expenseRoutes");
 
 const app = express();
 
+// CORS Configuration
+app.use(cors({
+  origin: [
+    "https://spentwise-personel-expenses-tracker-three.vercel.app"
+  ],
+  credentials: true,
+  methods: ["GET", "POST", "PUT", "DELETE", "PATCH", "OPTIONS"],
+  allowedHeaders: ["Content-Type", "Authorization"]
+}));
+
 // Middleware
-app.use(cors());
 app.use(express.json());
 
 // Connect MongoDB
